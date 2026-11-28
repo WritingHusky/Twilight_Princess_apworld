@@ -189,7 +189,7 @@ class TPWorld(World):
         options = self.options
 
         enabled_flags = TPFlag.Always
-        enabled_flags |= TPFlag.Boss
+        # enabled_flags |= TPFlag.Boss
         enabled_flags |= add_flag(options.golden_bugs_shuffled, TPFlag.Golden_Bug)
         enabled_flags |= add_flag(options.golden_bugs_shuffled, TPFlag.Bug_Reward)
         enabled_flags |= add_flag(options.shop_items_shuffled, TPFlag.Shop)
@@ -222,7 +222,7 @@ class TPWorld(World):
             | TPFlag.Poe
             | TPFlag.Shop
             # | TPFlag.Quest
-            | TPFlag.Boss
+            # | TPFlag.Boss
             # | TPFlag.Dungeon_Reward
             | TPFlag.Heart_Container
             | TPFlag.Heart_Piece

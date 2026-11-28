@@ -238,7 +238,10 @@ LOCATION_TABLE = {
     ),
     "Arbiters Grounds Dungeon Reward": TPLocationData(
         code=2,
-        flags=TPFlag.Dungeon | TPFlag.Arbiters_Grounds | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon
+        | TPFlag.Arbiters_Grounds
+        | TPFlag.Dungeon_Reward
+        | TPFlag.Boss,
         stage_id=TPStages.Arbiters_Grounds,
         type=TPLocationType.Region,
         region=NodeID.Arbiters_Grounds,
@@ -389,7 +392,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Arbiters_Grounds
         | TPFlag.Dungeon
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.Arbiters_Grounds,
         type=TPLocationType.Region,
         region=NodeID.Arbiters_Grounds,
@@ -498,7 +501,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Dungeon
         | TPFlag.City_in_The_Sky
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.City_in_the_Sky,
         type=TPLocationType.Region,
         region=NodeID.City_in_the_Sky,
@@ -591,7 +594,10 @@ LOCATION_TABLE = {
     ),
     "City in The Sky Dungeon Reward": TPLocationData(
         code=35,
-        flags=TPFlag.Dungeon | TPFlag.City_in_The_Sky | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon
+        | TPFlag.City_in_The_Sky
+        | TPFlag.Dungeon_Reward
+        | TPFlag.Boss,
         stage_id=TPStages.City_in_the_Sky,
         type=TPLocationType.Region,
         region=NodeID.City_in_the_Sky,
@@ -820,7 +826,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Dungeon
         | TPFlag.Forest_Temple
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.Forest_Temple,
         type=TPLocationType.Region,
         region=NodeID.Forest_Temple,
@@ -838,7 +844,10 @@ LOCATION_TABLE = {
     ),
     "Forest Temple Dungeon Reward": TPLocationData(
         code=59,
-        flags=TPFlag.Dungeon | TPFlag.Forest_Temple | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon
+        | TPFlag.Forest_Temple
+        | TPFlag.Dungeon_Reward
+        | TPFlag.Boss,
         stage_id=TPStages.Forest_Temple,
         type=TPLocationType.Region,
         region=NodeID.Forest_Temple,
@@ -874,7 +883,7 @@ LOCATION_TABLE = {
     ),
     "Forest Temple Gale Boomerang": TPLocationData(
         code=63,
-        flags=TPFlag.Forest_Temple | TPFlag.Dungeon | TPFlag.Boss,
+        flags=TPFlag.Forest_Temple | TPFlag.Dungeon,
         stage_id=TPStages.Forest_Temple,
         type=TPLocationType.Region,
         region=NodeID.Forest_Temple,
@@ -1004,7 +1013,7 @@ LOCATION_TABLE = {
     ),
     "Goron Mines Dungeon Reward": TPLocationData(
         code=77,
-        flags=TPFlag.Dungeon | TPFlag.Goron_Mines | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon | TPFlag.Goron_Mines | TPFlag.Dungeon_Reward | TPFlag.Boss,
         stage_id=TPStages.Goron_Mines,
         type=TPLocationType.Region,
         region=NodeID.Goron_Mines,
@@ -1025,7 +1034,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Dungeon
         | TPFlag.Goron_Mines
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.Goron_Mines,
         type=TPLocationType.Region,
         region=NodeID.Goron_Mines,
@@ -1533,7 +1542,10 @@ LOCATION_TABLE = {
     ),
     "Lakebed Temple Dungeon Reward": TPLocationData(
         code=130,
-        flags=TPFlag.Dungeon | TPFlag.Lakebed_Temple | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon
+        | TPFlag.Lakebed_Temple
+        | TPFlag.Dungeon_Reward
+        | TPFlag.Boss,
         stage_id=TPStages.Lakebed_Temple,
         type=TPLocationType.Region,
         region=NodeID.Lakebed_Temple,
@@ -1620,7 +1632,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Dungeon
         | TPFlag.Lakebed_Temple
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.Lakebed_Temple,
         type=TPLocationType.Region,
         region=NodeID.Lakebed_Temple,
@@ -1956,7 +1968,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Dungeon
         | TPFlag.Snowpeak_Ruins
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.Snowpeak_Ruins,
         type=TPLocationType.Region,
         region=NodeID.Snowpeak_Ruins,
@@ -2013,7 +2025,10 @@ LOCATION_TABLE = {
     ),
     "Snowpeak Ruins Dungeon Reward": TPLocationData(
         code=174,
-        flags=TPFlag.Dungeon | TPFlag.Snowpeak_Ruins | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon
+        | TPFlag.Snowpeak_Ruins
+        | TPFlag.Dungeon_Reward
+        | TPFlag.Boss,
         stage_id=TPStages.Snowpeak_Ruins,
         type=TPLocationType.Region,
         region=NodeID.Snowpeak_Ruins,
@@ -2194,7 +2209,7 @@ LOCATION_TABLE = {
         flags=TPFlag.Heart_Container
         | TPFlag.Dungeon
         | TPFlag.Temple_of_Time
-        | TPFlag.Boss,
+        | TPFlag.Dungeon_Reward,
         stage_id=TPStages.Temple_of_Time,
         type=TPLocationType.Region,
         region=NodeID.Temple_of_Time,
@@ -2269,7 +2284,10 @@ LOCATION_TABLE = {
     ),
     "Temple of Time Dungeon Reward": TPLocationData(
         code=199,
-        flags=TPFlag.Dungeon | TPFlag.Temple_of_Time | TPFlag.Dungeon_Reward,
+        flags=TPFlag.Dungeon
+        | TPFlag.Temple_of_Time
+        | TPFlag.Dungeon_Reward
+        | TPFlag.Boss,
         stage_id=TPStages.Temple_of_Time,
         type=TPLocationType.Region,
         region=NodeID.Temple_of_Time,
@@ -2724,7 +2742,7 @@ LOCATION_TABLE = {
     ),
     "Goron Springwater Rush": TPLocationData(
         code=238,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Hyrule_Field_Eldin | TPFlag.Boss,
+        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Hyrule_Field_Eldin,
         stage_id=TPStages.Eldin_Field,
         type=TPLocationType.Region,
         region=NodeID.Hyrule_Field,
