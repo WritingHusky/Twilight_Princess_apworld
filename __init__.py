@@ -1508,10 +1508,10 @@ class TPWorld(World):
 
         # Use the same weights for filler items used in the base randomizer.
         filler_consumables = [
-            # "Green Rupee",
-            # "Blue Rupee",
-            # "Yellow Rupee",
-            # "Red Rupee",
+            "Green Rupee",
+            "Blue Rupee",
+            "Yellow Rupee",
+            "Red Rupee",
             "Purple Rupee",
             "Orange Rupee",
             "Silver Rupee",
@@ -1532,27 +1532,27 @@ class TPWorld(World):
             "Ice Trap",
         ]
         filler_weights = [
-            # 1,  # Green Rupee
-            # 2,  # Blue Rupee
-            # 3,  # Yellow Rupee
-            # 1,  # Red Rupee
+            1,  # Green Rupee
+            1,  # Blue Rupee
+            3,  # Yellow Rupee
+            4,  # Red Rupee
             2,  # Purple Rupee
-            3,  # Orange Rupee
-            2,  # Silver Rupee
+            1,  # Orange Rupee
+            1,  # Silver Rupee
             # 1,  # Arrows 10
             # 2,  # Arrows 20
-            1,  # Arrows 30
+            2,  # Arrows 30
             1,  # Seeds 50
             # 1,  # Bombs 5
             # 2,  # Bombs 10
             # 2,  # Bombs 20
-            1,  # Bombs 30
+            2,  # Bombs 30
             # 1,  # Bomblings 3
             # 2,  # Bomblings 5
             1,  # Bomblings 10
             # 1,  # Water Bombs 3
             # 2,  # Water Bombs 5
-            1,  # Water Bombs 10
+            2,  # Water Bombs 10
             self.options.trap_frequency.value,  # Ice Trap
         ]
         assert len(filler_consumables) == len(
