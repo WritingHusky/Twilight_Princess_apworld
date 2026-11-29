@@ -2481,7 +2481,10 @@ LOCATION_TABLE = {
     ),
     "Cats Hide and Seek Minigame": TPLocationData(
         code=217,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Hidden_Village,
+        flags=TPFlag.Overworld
+        | TPFlag.Npc
+        | TPFlag.Hidden_Village
+        | TPFlag.Heart_Piece,
         stage_id=TPStages.Hidden_Village,
         type=TPLocationType.Region,
         region=NodeID.Eldin,
@@ -2742,7 +2745,10 @@ LOCATION_TABLE = {
     ),
     "Goron Springwater Rush": TPLocationData(
         code=238,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Hyrule_Field_Eldin,
+        flags=TPFlag.Overworld
+        | TPFlag.Npc
+        | TPFlag.Hyrule_Field_Eldin
+        | TPFlag.Heart_Piece,
         stage_id=TPStages.Eldin_Field,
         type=TPLocationType.Region,
         region=NodeID.Hyrule_Field,
@@ -3117,7 +3123,10 @@ LOCATION_TABLE = {
     ),
     "Talo Sharpshooting": TPLocationData(
         code=265,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Kakariko_Village,
+        flags=TPFlag.Overworld
+        | TPFlag.Npc
+        | TPFlag.Kakariko_Village
+        | TPFlag.Heart_Piece,
         stage_id=TPStages.Kakariko_Village,
         type=TPLocationType.Flag,
         region=None,
@@ -4116,7 +4125,7 @@ LOCATION_TABLE = {
     ),
     "Charlo Donation Blessing": TPLocationData(
         code=359,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Castle_Town,
+        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Castle_Town | TPFlag.Heart_Piece,
         stage_id=TPStages.Castle_Town,
         type=TPLocationType.Flag,
         region=None,
@@ -4971,7 +4980,7 @@ LOCATION_TABLE = {
     ),
     "Plumm Fruit Balloon Minigame": TPLocationData(
         code=438,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Lake_Hylia,
+        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Lake_Hylia | TPFlag.Heart_Piece,
         stage_id=TPStages.Lake_Hylia,
         type=TPLocationType.Flag,
         region=None,
@@ -5349,7 +5358,10 @@ LOCATION_TABLE = {
     ),
     "Herding Goats Reward": TPLocationData(
         code=455,
-        flags=TPFlag.Overworld | TPFlag.Npc | TPFlag.Ordona_Province,
+        flags=TPFlag.Overworld
+        | TPFlag.Npc
+        | TPFlag.Ordona_Province
+        | TPFlag.Heart_Piece,
         stage_id=TPStages.Ordon_Village,
         type=TPLocationType.Flag,
         region=None,
