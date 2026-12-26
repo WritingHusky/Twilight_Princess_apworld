@@ -1178,14 +1178,23 @@ def can_free_all_monkeys(state: CollectionState, player: int):
         and (
             can_use(state, player, "Lantern")
             or (
-                can_use(state, player, "Forest Temple Small Key", 4)
+                (
+                    state._tp_small_key_settings(player)
+                    == SmallKeySettings.option_startwith
+                )
                 and (has_bombs(state, player) or can_use(state, player, "Iron Boots"))
             )
         )
         and can_burn_webs(state, player)
         and can_use(state, player, "Gale Boomerang")
         and can_defeat_Bokoblin(state, player)
-        and can_use(state, player, "Forest Temple Small Key", 4)
+        and (
+            can_use(state, player, "Forest Temple Small Key", 4)
+            or (
+                state._tp_small_key_settings(player)
+                == SmallKeySettings.option_startwith
+            )
+        )
     )
 
 
@@ -1741,7 +1750,11 @@ def can_complete_eldin_twilight_glitched(state: CollectionState, player: int):
 
 def can_skip_key_to_deku_toad(state: CollectionState, player: int):
     return (
-        can_use(state, player, "Progressive Hidden Skill", 3)
+        (
+            state._tp_small_key_settings(player)
+            == SmallKeySettings.option_startwith
+        )
+        or can_use(state, player, "Progressive Hidden Skill", 3)
         or can_do_bs_moon_boots(state, player)
         or can_do_js_moon_boots(state, player)
         or can_do_lja(state, player)
