@@ -1,6 +1,6 @@
 ITEM_APID_BASE = 2320000
 
-VERSION = "v0.4.3"
+VERSION = "v0.4.2"
 
 # A list of all possible options for the settings map in slot data
 Settings_Format = {
