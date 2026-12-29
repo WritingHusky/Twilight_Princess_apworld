@@ -1031,10 +1031,11 @@ async def check_locations(ctx: TPContext) -> None:
                     in [IliaQuest.option_statue, IliaQuest.option_charm]
                 )
                 or (
-                    location == "Ilias Charm"
+                    location == "Ilia Charm"
                     and ctx.ilia_quest.value == IliaQuest.option_charm
                 )
             ):
+                locations_read.add(TPLocation.get_apid(data.code))
                 continue
 
         # Depening on locatin type find the memory address for the flag

@@ -2780,7 +2780,7 @@ LOCATION_TABLE = {
         type=TPLocationType.Flag,
         region=None,
         offset=0x813,
-        bit=0x40,
+        bit=0x20,
     ),
     "Kakariko Gorge Double Clawshot Chest": TPLocationData(
         code=240,
